@@ -1,7 +1,7 @@
 """Write the empty mug's 3 PM text message to /output/entry.txt.
 
-Chen's idea: a short love letter from the mug. Empty without you,
-literally, and the mug cannot fix that itself.
+Chen's idea: a short love letter from the mug, signed Yours, Mug.
+Empty without you, literally, and the mug cannot fix that itself.
 """
 import os
 
