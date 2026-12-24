@@ -1,15 +1,11 @@
 """Write the empty mug's 3 PM text message to /output/entry.txt.
 
-Voice notes: the mug texts like a neglected partner. Specific
-detail first (empty since the 2:40 "one more email"), then the
-punchline threat involving the water bottle it replaced.
+Chen's idea: a short love letter from the mug. Empty without you,
+literally, and the mug cannot fix that itself.
 """
 import os
 
-LINE = (
-    "3 PM check-in: I've been empty since your 2:40 'one more email.' "
-    "Refill me, or I tell the water bottle you've been cheating on it with me."
-)
+LINE = "Dear you: I'm empty without you. I cannot fix that. It's 3. Yours, Mug."
 
 
 def main() -> None:
